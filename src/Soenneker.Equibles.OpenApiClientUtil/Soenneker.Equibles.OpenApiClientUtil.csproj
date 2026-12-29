@@ -45,10 +45,8 @@
     </ItemGroup>
 
     <ItemGroup>
-        <ProjectReference Include="../../../soenneker.equibles.httpclients/src/Soenneker.Equibles.HttpClients/Soenneker.Equibles.HttpClients.csproj" Condition="Exists('../../../soenneker.equibles.httpclients/src/Soenneker.Equibles.HttpClients/Soenneker.Equibles.HttpClients.csproj')" />
-        <PackageReference Include="Soenneker.Equibles.HttpClients" Version="11.0.1" Condition="!Exists('../../../soenneker.equibles.httpclients/src/Soenneker.Equibles.HttpClients/Soenneker.Equibles.HttpClients.csproj')" />
-        <ProjectReference Include="../../../soenneker.equibles.openapiclient/src/Soenneker.Equibles.OpenApiClient/Soenneker.Equibles.OpenApiClient.csproj" Condition="Exists('../../../soenneker.equibles.openapiclient/src/Soenneker.Equibles.OpenApiClient/Soenneker.Equibles.OpenApiClient.csproj')" />
-        <PackageReference Include="Soenneker.Equibles.OpenApiClient" Version="11.0.1" Condition="!Exists('../../../soenneker.equibles.openapiclient/src/Soenneker.Equibles.OpenApiClient/Soenneker.Equibles.OpenApiClient.csproj')" />
+        <PackageReference Include="Soenneker.Equibles.HttpClients" Version="11.0.1" />
+        <PackageReference Include="Soenneker.Equibles.OpenApiClient" Version="11.0.2" />
         <PackageReference Include="Soenneker.Utils.AsyncSingleton" Version="11.0.933" />
     </ItemGroup>
 </Project>
